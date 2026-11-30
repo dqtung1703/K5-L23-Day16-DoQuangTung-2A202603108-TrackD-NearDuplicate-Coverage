@@ -1,0 +1,21 @@
+video_id,cell_id,timeofday,weather,first_frame,n_frames,seed
+b20b69d2-ca16c907,ngay_quang,daytime,clear,96,12,16
+b2208b0f-2796a692,ngay_quang,daytime,clear,96,12,16
+b20b69d2-64b9cdb8,ngay_quang,daytime,clear,96,12,16
+b20d494a-cdebe83e,ngay_quang,daytime,clear,96,12,16
+b202cae2-672e61c5,ngay_quang,daytime,clear,96,12,16
+b2102d00-a8c09be1,dem_quang,night,clear,96,12,16
+b1c81faa-3df17267,dem_quang,night,clear,96,12,16
+b2080dc7-f9b98a5f,dem_quang,night,clear,96,12,16
+b24ca67a-594d7d3c,dem_quang,night,clear,96,12,16
+b2331b83-648e56ca,dem_quang,night,clear,96,12,16
+b1d59b1f-a38aec79,chang_vang_quang,dawn/dusk,clear,96,12,16
+b1d4b62c-60aab822,chang_vang_quang,dawn/dusk,clear,96,12,16
+b1fbaab8-68db7df7,chang_vang_quang,dawn/dusk,clear,96,12,16
+b1cac6a7-04e33135,ngay_mua,daytime,rainy,44,20,16
+b1e1a7b8-65ec7612,ngay_mua,daytime,rainy,92,20,16
+b20eae11-18cd8ca2,dem_mua,night,rainy,82,40,16
+b2036451-aa924fd1,chang_vang_mua,dawn/dusk,rainy,96,12,16
+b1dd58c1-8b546ba7,unknown,dawn/dusk,partly cloudy,94,10,16
+b1ff4656-0435391e,unknown,daytime,overcast,97,10,16
+b1cd1e94-549d0bfe,unknown,daytime,undefined,97,10,16
