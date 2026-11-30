@@ -6,11 +6,11 @@ Cả nhóm chốt các quy ước dưới đây trong 10 phút đầu. Sau khi c
 
 Mỗi người chỉ sửa tệp của mình để tránh ghi đè.
 
-| Người | Vai trò | Tệp sở hữu |
-| --- | --- | --- |
-| Người 1 | Dữ liệu và độ phủ | `data_manifest.csv`, `evidence/quota.csv`, `evidence/observations.csv` |
-| Người 2 | Thuật toán gộp (pHash) | `evidence/clusters.csv` (tệp phụ), cột `grouped` trong `evidence/pairs.csv` |
-| Người 3 | Đánh giá và báo cáo | cột `near_duplicate` trong `evidence/pairs.csv`, `README.md`, `submission.json` |
+| Thành viên | MSSV | Vai trò | Tệp sở hữu |
+| --- | --- | --- | --- |
+| Đặng Thu Hương | 2A202503047 | Dữ liệu và độ phủ | `data_manifest.csv`, `evidence/quota.csv`, `evidence/observations.csv` |
+| Phạm Huỳnh | 2A202603135 | Thuật toán gộp (pHash) | `evidence/clusters.csv` (tệp phụ), cột `grouped` trong `evidence/pairs.csv` |
+| Đỗ Quang Tùng | 2A202603108 | Đánh giá và báo cáo | cột `near_duplicate` trong `evidence/pairs.csv`, `README.md`, `submission.json` |
 
 ## 2. Mã ảnh (`sample_id`)
 
@@ -74,7 +74,7 @@ Mỗi ô cần **3 cảnh** khác nhau (`target=3`). Đơn vị đếm là **c�
 
 | Phút | Mốc | Ai giao | Giao gì |
 | --- | --- | --- | --- |
-| 45 | Mốc 1 | Người 1 | `data/pool/`, `data_manifest.csv`, `observations.csv` |
-| 75 | Mốc 2 | Người 2 | `pairs.csv` (cột `grouped`), `clusters.csv` |
-| 100 | Mốc 3 | Người 3 | `pairs.csv` (cột `near_duplicate`), ma trận kết quả |
+| 45 | Mốc 1 | Đặng Thu Hương | `data/pool/`, `data_manifest.csv`, `observations.csv` |
+| 75 | Mốc 2 | Phạm Huỳnh | `pairs.csv` (cột `grouped`), `clusters.csv` |
+| 100 | Mốc 3 | Đỗ Quang Tùng | `pairs.csv` (cột `near_duplicate`), ma trận kết quả |
 | 120 | Nộp | Cả nhóm | README, JSON, CSV đầy đủ |
