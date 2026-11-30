@@ -1,23 +1,26 @@
 {
   "schema": "day16-codex-v1",
-  "group_id": "",
+  "group_id": "2A202603108",
   "track": "D",
-  "status": "draft",
+  "status": "completed",
   "protocol": {
-    "pool": "",
+    "pool": "bdd100k-track-d-pool-v1",
     "evaluation_unit": "scene",
     "baseline": {
-      "name": "",
+      "name": "Đếm số ảnh trước khi gộp trên từng ô độ phủ",
       "seed": null
     },
     "proposed": {
-      "name": "",
+      "name": "Đếm số cảnh duy nhất sau khi gộp theo video_id đã xác minh và đối chiếu độ tin cậy với pHash",
       "seed": null
     },
-    "split_rule": "",
-    "verification_rule": "",
+    "split_rule": "So sánh hai cách đếm (số ảnh trước gộp vs số cảnh sau gộp) trên cùng tập ảnh pool và cùng 9 ô thoi_diem x thoi_tiet; báo riêng mẫu unknown.",
+    "verification_rule": "Dùng mã video gốc (video_id) của BDD100K làm scene_id đã xác minh (scene_basis=verified); kiểm bằng mắt các cặp trong evidence/pairs.csv (ưu tiên cặp sát ngưỡng Hamming và cặp gộp khác video_id) để gán near_duplicate và phát hiện ca gộp sai.",
     "scene_basis": "verified",
-    "coverage_axes": [],
-    "grouping_rule": ""
+    "coverage_axes": [
+      "thoi_diem",
+      "thoi_tiet"
+    ],
+    "grouping_rule": "Gộp theo mã cảnh video_id đã xác minh để tính độ phủ thực theo ô; chạy pHash theo ngưỡng khoảng cách Hamming để kiểm chứng tỷ lệ gộp đúng và gộp sai."
   }
 }
