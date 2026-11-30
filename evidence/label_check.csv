@@ -1,0 +1,21 @@
+video_id,cell_id,timeofday,weather,checked_frame,visual_ok,note
+b20b69d2-ca16c907,ngay_quang,daytime,clear,img-b20b69d2-ca16c907-0102,true,
+b2208b0f-2796a692,ngay_quang,daytime,clear,img-b2208b0f-2796a692-0102,true,
+b20b69d2-64b9cdb8,ngay_quang,daytime,clear,img-b20b69d2-64b9cdb8-0102,true,
+b20d494a-cdebe83e,ngay_quang,daytime,clear,img-b20d494a-cdebe83e-0102,false,"Ánh sáng giống dawn/dusk, nhãn BDD là daytime"
+b202cae2-672e61c5,ngay_quang,daytime,clear,img-b202cae2-672e61c5-0102,true,
+b2102d00-a8c09be1,dem_quang,night,clear,img-b2102d00-a8c09be1-0102,true,
+b1c81faa-3df17267,dem_quang,night,clear,img-b1c81faa-3df17267-0102,true,
+b2080dc7-f9b98a5f,dem_quang,night,clear,img-b2080dc7-f9b98a5f-0102,true,
+b24ca67a-594d7d3c,dem_quang,night,clear,img-b24ca67a-594d7d3c-0102,true,
+b2331b83-648e56ca,dem_quang,night,clear,img-b2331b83-648e56ca-0102,true,
+b1d59b1f-a38aec79,chang_vang_quang,dawn/dusk,clear,img-b1d59b1f-a38aec79-0102,false,"Trông giống daytime hơn, nhãn BDD là dawn/dusk"
+b1d4b62c-60aab822,chang_vang_quang,dawn/dusk,clear,img-b1d4b62c-60aab822-0102,true,
+b1fbaab8-68db7df7,chang_vang_quang,dawn/dusk,clear,img-b1fbaab8-68db7df7-0102,true,
+b1cac6a7-04e33135,ngay_mua,daytime,rainy,img-b1cac6a7-04e33135-0054,true,
+b1e1a7b8-65ec7612,ngay_mua,daytime,rainy,img-b1e1a7b8-65ec7612-0102,true,
+b20eae11-18cd8ca2,dem_mua,night,rainy,img-b20eae11-18cd8ca2-0102,true,
+b2036451-aa924fd1,chang_vang_mua,dawn/dusk,rainy,img-b2036451-aa924fd1-0102,true,"Lần đầu không thấy mưa; xem lại các khung khác thì có mưa, khớp rainy"
+b1dd58c1-8b546ba7,unknown,dawn/dusk,partly cloudy,img-b1dd58c1-8b546ba7-0099,false,"Trông giống daytime, nhãn BDD là dawn/dusk (thời tiết partly cloudy nên vẫn unknown)"
+b1ff4656-0435391e,unknown,daytime,overcast,img-b1ff4656-0435391e-0102,true,"Camera mờ, trời hơi âm u, khớp overcast"
+b1cd1e94-549d0bfe,unknown,daytime,undefined,img-b1cd1e94-549d0bfe-0102,true,"Nhãn weather=undefined; mắt thấy trời quang, nắng rõ"

@@ -61,10 +61,21 @@ def main():
     by_video = {r["video_id"]: r for r in conditions}
     chosen = pick_videos(conditions)
 
+    # Video có nhãn BDD mâu thuẫn với kiểm bằng mắt (visual_ok=false) -> cell_id=unknown.
+    # Lý do: điều kiện thật chưa biết. Không tự gán lại nhãn để khỏi trộn nhãn nhóm vào nhãn gốc.
+    disputed = set()
+    check_path = Path("evidence/label_check.csv")
+    if check_path.exists():
+        disputed = {
+            r["video_id"] for r in csv.DictReader(open(check_path, encoding="utf-8"))
+            if r["visual_ok"].strip().lower() == "false"
+        }
+
     manifest, observations, selected = [], [], []
     with RemoteZip(TRACK_ZIP) as z:
         names = {i.filename for i in z.infolist() if not i.is_dir()}
         for cell, video, n_frames in chosen:
+            final_cell = "unknown" if video in disputed else cell
             total = int(by_video[video]["n_frames"])
             start = (total - n_frames) // 2 + 1  # lấy đoạn giữa video, khung đánh số từ 1
             out_dir = Path("data/pool") / video
@@ -95,11 +106,12 @@ def main():
                     "role": "pool",
                     "group_id": video,
                 })
-                observations.append({"sample_id": sample_id, "cell_id": cell, "scene_id": video})
-            print(f"{cell:18} {video}  frames {start}-{start + n_frames - 1}")
+                observations.append({"sample_id": sample_id, "cell_id": final_cell, "scene_id": video})
+            print(f"{final_cell:18} {video}  frames {start}-{start + n_frames - 1}")
             info = by_video[video]
             selected.append({
-                "video_id": video, "cell_id": cell, "timeofday": info["timeofday"],
+                "video_id": video, "cell_id": cell, "final_cell_id": final_cell,
+                "timeofday": info["timeofday"],
                 "weather": info["weather"], "first_frame": start, "n_frames": n_frames,
                 "seed": SEED,
             })
