@@ -1,11 +1,11 @@
 cell_id,n_images,n_clusters_estimate,threshold
 chang_vang_mua,12,11,10
-chang_vang_quang,36,15,10
+chang_vang_quang,24,3,10
 chang_vang_suong,0,0,10
 dem_mua,40,18,10
 dem_quang,60,15,10
 dem_suong,0,0,10
 ngay_mua,40,15,10
-ngay_quang,60,14,10
+ngay_quang,48,12,10
 ngay_suong,0,0,10
-unknown,30,4,10
+unknown,54,18,10
